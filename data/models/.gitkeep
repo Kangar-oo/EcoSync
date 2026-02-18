@@ -1,0 +1,7 @@
+# Keep this directory but add .gitkeep to track it
+# This directory will contain:
+# - Trained model checkpoints (.pth files)
+# - Model weights and biases
+# - Pre-trained model files
+# - Fine-tuned models
+# - Model versioning files

@@ -1,0 +1,41 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include requirements.txt
+include setup.py
+include MANIFEST.in
+
+# Include documentation
+recursive-include docs *.md *.rst *.txt
+
+# Include configuration files
+recursive-include echosync *.yaml *.yml *.json *.toml
+
+# Include data structure (but not actual data)
+recursive-include data *.gitkeep
+
+# Include test files
+recursive-include tests *.py
+
+# Include scripts
+recursive-include scripts *.py
+
+# Exclude compiled files and cache
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .DS_Store
+global-exclude *.so
+global-exclude .coverage
+global-exclude .pytest_cache
+
+# Exclude large data files and models
+prune data/raw/*
+prune data/processed/*
+prune data/models/*
+prune checkpoints/*
+prune output/*
+prune logs/*

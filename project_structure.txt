@@ -1,0 +1,41 @@
+echosync/
+├── __init__.py
+├── config.py
+├── main.py
+├── vision/
+│   ├── __init__.py
+│   ├── spatial_stream.py
+│   ├── affective_stream.py
+│   └── temporal_integration.py
+├── nlg/
+│   ├── __init__.py
+│   ├── transformer_model.py
+│   └── grammar_mapper.py
+├── synthesis/
+│   ├── __init__.py
+│   ├── affective_tts.py
+│   └── ssml_generator.py
+├── utils/
+│   ├── __init__.py
+│   ├── preprocessing.py
+│   └── postprocessing.py
+└── models/
+    ├── __init__.py
+    ├── cnn_models.py
+    └── lstm_models.py
+
+tests/
+├── __init__.py
+├── test_vision.py
+├── test_nlg.py
+└── test_synthesis.py
+
+data/
+├── raw/
+├── processed/
+└── models/
+
+scripts/
+├── train.py
+├── evaluate.py
+└── demo.py

@@ -1,0 +1,6 @@
+# Keep this directory but add .gitkeep to track it
+# This directory will contain:
+# - Raw ISL video data
+# - Unprocessed gesture recordings
+# - Original emotion datasets
+# - Unannotated sign language videos

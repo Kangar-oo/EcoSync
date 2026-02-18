@@ -1,0 +1,7 @@
+# Keep this directory but add .gitkeep to track it
+# This directory will contain:
+# - Preprocessed video frames
+# - Extracted hand landmarks
+# - Processed emotion vectors
+# - Cleaned and normalized data
+# - Training/validation/test splits
