@@ -382,6 +382,4 @@ If you use EchoSync in your research, please cite:
 
 ## Contact
 
-- Project Website: [https://echosync.example.com]
-- Issues: [GitHub Issues]
-- Email: echosync@example.com
+- Email: rajarshisahoo97@gmail.com.com
